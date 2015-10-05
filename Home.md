@@ -19,3 +19,11 @@
 1. termに値が設定されること
 1. `Begin Search`ボタンをクリック
 1. Resultsに結果が表示されること
+
+## Subboardでtargetを設定
+1. `Choose a target`を変更する
+1. タイトルの@移行が変更されること
+1. SubboardのSample queries内のURLをクリック
+1. Dashboardの`Natural Language Query`に選んだ文章が設定されること
+1. `Graphicate!`ボタンをクリック
+1. Subboardの`Choose a target`がさっき選んだ値であること
